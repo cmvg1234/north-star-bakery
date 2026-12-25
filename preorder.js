@@ -115,6 +115,7 @@ function validateForm() {
   const email = form.elements.email;
   const pickup = form.elements.pickup;
   const details = form.elements.details;
+  const request = form.elements.request;
   const today = new Date();
   const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
     .toISOString().slice(0, 10);
@@ -123,6 +124,7 @@ function validateForm() {
   const checks = [
     { field: name, valid: name.value.trim().length >= 2, message: "Enter your name (at least 2 characters)." },
     { field: email, valid: email.validity.valid && email.value.trim() !== "", message: "Enter a valid email address." },
+    { field: request, valid: request.value !== "", message: "Choose what you need help with." },
     { field: pickup, valid: pickup.value !== "" && pickup.value >= localToday, message: "Choose today or a future pickup date." },
     { field: details, valid: details.value.trim().length >= 10, message: "Add at least 10 characters describing your request." }
   ];
