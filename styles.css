@@ -96,3 +96,17 @@ button[type="reset"] { background: var(--terracotta); }
   .hero picture img { min-height: 460px; }
   .section { margin-top: 3.5rem; }
 }
+
+
+/* Touchstone 4: order builder, validation, and status feedback */
+.order-summary { margin: 1.2rem 0; padding: 1rem; background: var(--cream); border: 1px solid var(--line); border-radius: .85rem; }
+.order-summary h3 { margin-bottom: .5rem; }
+.order-summary ul { list-style: none; margin: 0; padding: 0; }
+.order-item { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.order-item span { overflow-wrap: anywhere; }
+.order-total { margin: .9rem 0 0; color: var(--brown); }
+.remove-item { padding: .45rem .75rem; font-size: .8rem; background: var(--terracotta); flex: 0 0 auto; }
+.field-error { display: block; min-height: 1.1em; margin: -.65rem 0 .65rem; color: #9b2f24; font: .85rem Arial, sans-serif; }
+[aria-invalid="true"] { border-color: #9b2f24; outline: 2px solid rgba(155,47,36,.16); }
+.is-error { color: #9b2f24; }
+#storage-status, #form-status { margin-top: .65rem; }
